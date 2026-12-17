@@ -192,7 +192,7 @@ _OakTimeWhoaMinutesText::
 	text_end
 
 _OakTimeMinutesQuestionMarkText::
-	text "?"
+	text ""
 	done
 
 _OakTimeOversleptText::

@@ -342,7 +342,7 @@ OakTimeWhoaMinutesText:
 	ld [hl], '¿'
 	inc hl
 	call DisplayMinutesWithMinString
-	;ld a, '?' ; FYI: Hotfix to solve question mark duplication glitch while translating the decompilated code
+	ld a, '?'
 	ld [bc], a
 	inc bc
 	ld hl, .OakTimeMinutesQuestionMarkText
